@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "787867533938",
+    "project_id": "almaty-student-hub-92b87",
+    "storage_bucket": "almaty-student-hub-92b87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787867533938:android:eb308c0d5ce1840f7178eb",
+        "android_client_info": {
+          "package_name": "com.example.almaty_student_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNtDYOK62yH_cfuDJ4dv3y2NRWuw7V80c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
